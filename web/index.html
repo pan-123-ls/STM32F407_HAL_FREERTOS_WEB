@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+    <title>设备控制面板</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/scripts.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>设备监控与控制</h1>
+        
+        <!-- 实时数据显示 -->
+        <div class="sensor-data">
+            <h2>传感器数据</h2>
+            <div class="data-row">
+                <span>温度:</span>
+                <span id="temperature">--</span> °C
+            </div>
+            <div class="data-row">
+                <span>湿度:</span>
+                <span id="humidity">--</span> %
+            </div>
+        </div>
+        
+        <!-- 控制面板 -->
+        <div class="control-panel">
+            <h2>设备控制</h2>
+            <button onclick="sendCommand('LED_ON')">开启LED</button>
+            <button onclick="sendCommand('LED_OFF')">关闭LED</button>
+            <button onclick="sendCommand('REBOOT')">重启设备</button>
+        </div>
+        
+        <a href="/config.html">配置设置</a>
+    </div>
+</body>
+</html>
